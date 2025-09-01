@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionario HTML</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/Style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header row">
+            <div class="logo col-md-2">
+                <img src="./IMG/Logo.png" alt="Logo"  style="height: 100px;">
+            </div>
+            <div class="title col-md-10">
+                <h1>📝 Cuestionario de Evaluación</h1>
+                <h4>Capítulo 2: Estructura básica de un documento HTML</h4>
+            </div>
+        </div>
+
+        <div class="quiz-content" id="quiz">
+            <!-- Campo para nombre del estudiante -->
+            <div class="student-info">
+                <h3>Información del Estudiante</h3>
+                <div class="form-group">
+                    <label for="studentName">Nombre del Estudiante: <span class="required">*</span></label>
+                    <input type="text" id="studentName" class="form-control" required>
+                </div>
+            </div>
+            
+            <!-- Pregunta 1 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">1</span>
+                    ¿Cuál es la primera línea que SIEMPRE debe aparecer en un documento HTML?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="a">
+                            A) &lt;html&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="b">
+                            B) &lt;!DOCTYPE html&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="c">
+                            C) &lt;head&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q1" value="d">
+                            D) &lt;meta charset="UTF-8"&gt;
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 2 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">2</span>
+                    ¿Para qué sirve el atributo lang='es' en la etiqueta?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="a">
+                            A) Para cambiar el idioma del navegador
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="b">
+                            B) Para traducir automaticamente la página
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="c">
+                            C) Para indicar al navegador el idioma del contenido
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q2" value="d">
+                            D) No tiene ninguna función
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 3 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">3</span>
+                    ¿Qué información va dentro de la etiqueta &lt;head&gt;?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="a">
+                            A) Todo el contenido visible de la página
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="b">
+                            B) Solo el título de la página
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="c">
+                            C) Información sobre la página que no es visible al usuario 
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q3" value="d">
+                            D) Las imágenes de la página
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 4 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">4</span>
+                    ¿Para qué sirve &lt;meta charset='UTF-8'&gt;?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="a">
+                            A) Para cambiar el color del texto
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="b">
+                            B) Para permitir el uso de caracteres especiales como acentos y eñes
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="c">
+                            C) Para hacer la página más rápida
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q4" value="d">
+                            D) Para la compatibilidad con dispositivos móviles
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 5 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">5</span>
+                    ¿Dónde se escribe todo el contenido visible de la página web?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="a">
+                            A) En la etiqueda &lt;head&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="b">
+                             B) En la etiqueda &lt;title&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="c">
+                             C) En la etiqueda &lt;body&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q5" value="d">
+                             D) En la etiqueta &lt;html&gt;
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Pregunta 6 -->
+            <div class="question">
+                <h3>
+                    <span class="question-number">6</span>
+                    ¿Cuál es la sintaxis correcta para escribir un comentario en HTML?
+                </h3>
+                <ul class="options">
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="a">
+                            A) // Esto es un comentario
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="b">
+                            B) /* Esto es un comentario */
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="c">
+                            C) &lt;!-- Esto es un comentario --&gt;
+                        </label>
+                    </li>
+                    <li>
+                        <label>
+                            <input type="radio" name="q6" value="d">
+                            D) # Esto es un comentario
+                        </label>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="buttons">
+                <button type="button" class="btn btn-primary" onclick="gradeQuiz()">
+                    🎯 Calificar Cuestionario
+                </button>
+            </div>
+        </div>
+
+        <div class="results" id="results">
+            <h2>📊 Resultados del Cuestionario</h2>
+            <div class="score" id="score"></div>
+            <div class="grade-info" id="gradeInfo"></div>
+            <div class="buttons">
+                <button type="button" class="btn btn-secondary" onclick="downloadResults()">
+                    Descargar Resultados (PDF)
+                </button>
+                <button type="button" class="btn btn-primary" onclick="restartQuiz()">
+                    🔄 Reiniciar Cuestionario
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="./JS/JavaScript.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</body>
+</html>
